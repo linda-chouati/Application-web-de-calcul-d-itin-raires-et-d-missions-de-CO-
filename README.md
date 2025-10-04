@@ -66,4 +66,4 @@ On obtient une archive WAR à déployer sur un serveur Tomcat.
 - Gifu Ionut
 - Josserand Léo
 - Raveloson Maherinirina
-- Ruiz Charlotte# Application-web-de-calcul-d-itin-raires-et-d-missions-de-CO-
+- Ruiz Charlotte
