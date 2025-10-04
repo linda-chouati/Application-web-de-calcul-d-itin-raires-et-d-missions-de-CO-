@@ -1,11 +1,15 @@
 # Projet Transversal - G14
 
-## Lien vers le site web
+<p align="center">
+  <img src="data/app_co2.png" alt="Aperçu de l'application" width="600"/>
+</p>
 
-http://192.168.75.28/
+## Description du projet
 
-Pour tester l’API du backend, un environnement de tests GraphiQL est disponible à l’adresse
-suivante : https://myselfleo.com/mif10/graphiql
+Cette application web permet de **calculer des itinéraires multi-modes** (voiture, vélo, marche) en estimant **la durée, la distance et les émissions de CO₂** associées.  
+Elle offre une **carte interactive** permettant à l’utilisateur de visualiser les trajets, comparer les modes de transport et gérer ses favoris via un espace de connexion.
+
+L’objectif du projet est de proposer un outil de **sensibilisation à l’impact carbone des déplacements** à travers une interface simple et intuitive.
 
 ## Wiki
 
